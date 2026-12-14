@@ -13,8 +13,8 @@
 | **Mata Kuliah** | Interaksi Manusia dan Komputer (IMK) |
 | **Jenis Tugas** | Case-Project Penilaian Akhir Semester (PAS) |
 | **Judul Topik Proyek** | **Perancangan Antarmuka dan Prototipe Sistem Informasi E-Ticketing Speedboat Pelabuhan Tengkayu I Tarakan Berbasis Web (Desktop & Mobile)** |
-| **Laman / URL Figma (Share On)** | `[Tempelkan tautan Share Figma Anda di sini — pastikan akses "Anyone with the link can view"]` |
-| **Repositori Proyek** | https://github.com/Randi17929/Pemrograman-Web-Randi |
+| **Laman / URL Figma (Share On)** | https://www.figma.com/design/aGygc5eglsD3EQHUvMWqjA/IMK-PAS?t=jTbgSGlhsoRjlNgk-1 |
+| **Repositori Proyek** | https://github.com/Randi17929/e-ticketing-tengkayu |
 
 ---
 
@@ -125,14 +125,9 @@ Tabel berikut menjelaskan fungsi dan fitur setiap halaman untuk melengkapi **Poi
 - **Program Studi / Kelas:** Teknik Komputer / Kelas A1 (Angkatan 2024)
 - **Institusi:** Universitas Borneo Tarakan
 - **Domisili:** Tarakan, Kalimantan Utara
-- **Tempat, Tanggal Lahir:** `[Tarakan, DD Bulan YYYY]`
-- **Email:** `[email.anda@gmail.com]`
-- **No. HP / WhatsApp:** `[08xx-xxxx-xxxx]`
-- **GitHub:** https://github.com/Randi17929/Pemrograman-Web-Randi
+- **GitHub:** https://github.com/Randi17929/e-ticketing-tengkayu
 - **Pendidikan:**
   - S1 Teknik Komputer — Universitas Borneo Tarakan (2024 – Sekarang)
-  - `[Nama SMA/SMK Anda]` — `[Jurusan]` (`[Tahun Masuk – Tahun Lulus]`)
 - **Pengalaman & Proyek:**
   - **Perancang UI/UX & Pengembang Web — E-Ticketing Speedboat Pelabuhan Tengkayu I (2026):** Merancang *wireframe*, *mockup* desktop & mobile, prototipe Figma, serta implementasi web penuh (React + TypeScript + Laravel + MySQL).
-  - `[Tambahkan pengalaman organisasi / kepanitiaan / proyek lain jika ada]`
 - **Keahlian (*Skills*):** UI/UX Design (Figma), Wireframing & Prototyping, HTML5 & CSS3, React & TypeScript, Laravel & PHP, MySQL Database, Git & GitHub.

@@ -12,7 +12,9 @@ Panduan ini menjelaskan cara menggunakan aplikasi **E-Ticketing Speedboat Pelabu
 1. **Masuk / Login:**
    - Buka [https://tengkayutiket.my.id](https://tengkayutiket.my.id), klik menu **Masuk** (atau tombol login saat memesan).
    - Klik **Login dengan Google** dan pilih akun Google Anda.
-   - `[Screenshot 1: Halaman Beranda & Login Google]`
+
+   ![Halaman Beranda & Login Google](./gambar/Halaman%20Beranda%20&%20Login%20Google.png)
+   *Gambar 1: Halaman Beranda dan opsi Login dengan Google.*
 2. **Cari Jadwal Speedboat:**
    - Pada form **Pencarian Tiket Speedboat**, pilih **Ke (Tujuan)** (mis. Pulau Bunyu, Tanjung Selor, Nunukan, Malinau), **Tanggal Berangkat**, dan **Jumlah Penumpang**.
    - Klik **Cari Jadwal** untuk melihat daftar kapal yang tersedia beserta sisa kursi dan tarif.
@@ -22,7 +24,9 @@ Panduan ini menjelaskan cara menggunakan aplikasi **E-Ticketing Speedboat Pelabu
    - Pilih metode **Transfer Bank** (klik **Salin Nomor Rekening**) atau **QRIS** (klik **Unduh QR** jika membayar dari galeri aplikasi e-wallet).
    - Unggah foto/PDF bukti pembayaran sebelum batas waktu 15 menit habis.
    - Klik **Kirim Bukti Pembayaran**, lalu centang kotak **"I'm not a robot" (reCAPTCHA v2)** pada pop-up verifikasi keamanan.
-   - `[Screenshot 2: Halaman Pembayaran & Verifikasi reCAPTCHA]`
+
+   ![Halaman Pembayaran & Verifikasi reCAPTCHA](./gambar/Halaman%20Pembayaran%20&%20Verifikasi%20reCAPTCHA.png)
+   *Gambar 2: Halaman Pembayaran beserta verifikasi keamanan reCAPTCHA v2.*
 5. **Lihat E-Tiket & Keluar:**
    - Setelah pembayaran diverifikasi **Lunas** oleh Admin, buka menu **Pesanan Saya → Lihat E-Tiket** untuk menampilkan **QR Code** saat naik kapal di dermaga.
    - Klik **Keluar** pada menu profil jika sudah selesai menggunakan perangkat bersama.
@@ -38,7 +42,9 @@ Panduan ini menjelaskan cara menggunakan aplikasi **E-Ticketing Speedboat Pelabu
 3. **Kelola Keberangkatan & Jadwal:** gunakan menu **Keberangkatan** untuk menandai kapal *Ditunda* atau *Dibatalkan* jika ada kendala cuaca, atau **Daftar Pesanan** untuk memindah jadwal / memproses *refund*.
 4. **Kelola Data Master & Akun Staf:** buka menu **Data Master** untuk menambah/mengubah tujuan pelabuhan, armada kapal, jadwal rutin, serta membuat akun **Petugas** atau **Agen Mitra** baru.
 5. **Unduh Laporan & Keluar:** buka menu **Laporan**, pilih rentang tanggal, lalu klik **Unduh Excel (`.xlsx`)**. Selalu klik **Keluar** setelah selesai bertugas.
-   - `[Screenshot 3: Dashboard Admin & Menu Verifikasi Pembayaran]`
+
+   ![Dashboard Admin & Menu Verifikasi Pembayaran](./gambar/Dashboard%20Admin%20&%20Menu%20Verifikasi%20Pembayaran.png)
+   *Gambar 3: Tampilan Dashboard Admin dan menu Verifikasi Pembayaran.*
 
 ---
 
@@ -62,7 +68,12 @@ Panduan ini menjelaskan cara menggunakan aplikasi **E-Ticketing Speedboat Pelabu
    - Sistem akan memeriksa keaslian QR dan status **Lunas**. Centang penumpang yang hadir lalu klik **Catat Naik Kapal**.
    - Sistem otomatis menolak jika penumpang yang sama di-scan ulang (*scan* ganda).
 3. **Cek Manifes & Keluar:** buka menu **Manifes** untuk melihat daftar seluruh penumpang yang sudah naik dan yang belum naik pada tanggal keberangkatan hari ini, lalu klik **Keluar** jika pergantian shift.
-   - `[Screenshot 4: Halaman Scan QR & Manifes Penumpang]`
+
+   ![Halaman Scan QR](./gambar/Halaman%20Scan%20QR.png)
+   *Gambar 4: Halaman Scan QR Boarding untuk Petugas Dermaga.*
+
+   ![Halaman Manifes Penumpang](./gambar/Halaman%20Manifes%20Penumpang.png)
+   *Gambar 5: Halaman Manifes Penumpang Lunas.*
 
 ---
 
