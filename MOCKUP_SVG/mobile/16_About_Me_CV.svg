@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+      <defs>
+      <linearGradient id="m16_bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#f0f9ff"/>
+        <stop offset="100%" stop-color="#dbeafe"/>
+      </linearGradient>
+      <linearGradient id="m16_btn" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0284c7"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="m16_ok" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#059669"/>
+      </linearGradient>
+      <linearGradient id="m16_logo" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="m16_sky" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#bae6fd"/>
+        <stop offset="100%" stop-color="#7dd3fc"/>
+      </linearGradient>
+      <filter id="m16_sh" x="-4%" y="-4%" width="108%" height="114%">
+        <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+      </filter>
+    </defs>
+      <clipPath id="m16_clip"><rect x="0" y="0" width="390" height="844" rx="26"/></clipPath>
+      <g clip-path="url(#m16_clip)">
+        <rect x="0" y="0" width="390" height="844" fill="url(#m16_bg)"/>
+        <g id="MobileHeader">
+        <rect x="0" y="0" width="390" height="88" fill="#ffffff"/>
+        <rect x="0" y="85" width="390" height="3" fill="#0284c7"/>
+        <g id="StatusBar">
+      <text x="24" y="24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">09:41</text>
+      <g transform="translate(318 14)" fill="#0f172a">
+        <rect x="0" y="6" width="3" height="5" rx="0.8"/><rect x="4.5" y="4" width="3" height="7" rx="0.8"/>
+        <rect x="9" y="2" width="3" height="9" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/>
+        <path d="M23 3.5a7.5 7.5 0 0 1 10 0M25 6.2a4.8 4.8 0 0 1 6 0" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="28" cy="9.5" r="1.2"/>
+        <rect x="38" y="1" width="21" height="10" rx="2.5" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+        <rect x="40" y="3" width="15" height="6" rx="1.2"/>
+        <rect x="60" y="4" width="2" height="4" rx="0.8"/>
+      </g>
+    </g>
+        <g transform="translate(16 51) scale(0.9167)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></g>
+        <g transform="translate(52 46) scale(0.6667)">
+      <circle cx="24" cy="24" r="23" fill="#0284c7"/>
+      <circle cx="24" cy="24" r="20.5" fill="url(#m16_logo)" stroke="#bae6fd" stroke-width="1.5"/>
+      <g transform="translate(12.5 12) scale(0.96)" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/>
+      </g>
+    </g>
+        <text x="92" y="67" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="start">E-Ticketing Tengkayu</text>
+        
+        <circle cx="360" cy="62" r="15" fill="url(#m16_btn)" stroke="#e0f2fe" stroke-width="2"/>
+        <text x="360" y="66.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+      </g>
+        
+      <!-- Profile Hero Card -->
+      <g id="ProfileHero">
+        <rect x="16" y="102" width="358" height="214" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m16_sh)"/>
+        <clipPath id="m16_ph"><rect x="16" y="102" width="358" height="86" rx="14"/></clipPath>
+        <g clip-path="url(#m16_ph)">
+          <rect x="16" y="102" width="358" height="96" fill="url(#m16_btn)"/>
+        </g>
+        <rect x="16" y="176" width="358" height="14" fill="#ffffff"/>
+        <circle cx="195" cy="176" r="44" fill="#fff" stroke="#38bdf8" stroke-width="3"/>
+        <circle cx="195" cy="176" r="39" fill="#e0f2fe"/>
+        <g transform="translate(173 154) scale(1.8333)" fill="none" stroke="#0369a1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g>
+        <text x="195" y="244" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#1f2937" text-anchor="middle">[Nama Lengkap Anda]</text>
+        <text x="195" y="264" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700" fill="#0284c7" text-anchor="middle">NPM: [24xxxxxxxx] · Teknik Komputer</text>
+        <text x="195" y="284" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="middle">UI/UX Designer &amp; Web Developer (PAS IMK)</text>
+        <g>
+      <rect x="134" y="294" width="122" height="20" rx="10" fill="#f0f9ff"/>
+      <text x="195" y="307.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">About Me · CV</text>
+    </g>
+      </g>
+
+      <!-- Data Diri -->
+      <g id="BioCard">
+        <rect x="16" y="328" width="358" height="134" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m16_sh)"/>
+        <g transform="translate(28 342) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></g>
+        <text x="50" y="355" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#1f2937" text-anchor="start">Data Diri &amp; Kontak</text>
+        
+              <g transform="translate(28 368) scale(0.5833)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+              <text x="48" y="379" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.8" font-weight="400" fill="#1f2937" text-anchor="start">Tarakan, Kalimantan Utara</text>
+            
+              <g transform="translate(28 390) scale(0.5833)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g>
+              <text x="48" y="401" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.8" font-weight="400" fill="#1f2937" text-anchor="start">nama.anda@email.com</text>
+            
+              <g transform="translate(28 412) scale(0.5833)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></g>
+              <text x="48" y="423" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.8" font-weight="400" fill="#1f2937" text-anchor="start">0812-xxxx-xxxx</text>
+            
+              <g transform="translate(28 434) scale(0.5833)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></g>
+              <text x="48" y="445" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.8" font-weight="400" fill="#1f2937" text-anchor="start">Universitas Borneo Tarakan</text>
+            
+      </g>
+
+      <!-- Pendidikan & Pengalaman -->
+      <g id="ExpCard">
+        <rect x="16" y="474" width="358" height="198" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m16_sh)"/>
+        <g transform="translate(28 488) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></g>
+        <text x="50" y="501" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#1f2937" text-anchor="start">Pendidikan &amp; Pengalaman</text>
+
+        <rect x="28" y="514" width="334" height="66" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="38" y="534" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="start">S1 Teknik Komputer — Univ. Borneo Tarakan</text>
+        <text x="38" y="550" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#6b7280" text-anchor="start">2024 – Sekarang · Mata Kuliah IMK &amp; Pemrograman Web</text>
+        <text x="38" y="568" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#6b7280" text-anchor="start">Fokus pada perancangan UI/UX dan aplikasi web.</text>
+
+        <rect x="28" y="590" width="334" height="68" rx="8" fill="#f0f9ff" stroke="#e0f2fe"/>
+        <text x="38" y="610" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1" text-anchor="start">Proyek: E-Ticketing Speedboat Tengkayu</text>
+        <text x="38" y="626" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#6b7280" text-anchor="start">2026 · Perancang Wireframe, Mockup &amp; Prototipe</text>
+        <text x="38" y="644" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#1f2937" text-anchor="start">Implementasi antarmuka React + TypeScript + Laravel.</text>
+      </g>
+
+      <!-- Keahlian -->
+      <g id="SkillsCard">
+        <rect x="16" y="684" width="358" height="138" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m16_sh)"/>
+        <g transform="translate(28 698) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></g>
+        <text x="50" y="711" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#1f2937" text-anchor="start">Keahlian Utama</text>
+        <g>
+      <rect x="28" y="724" width="106" height="24" rx="12" fill="#e0f2fe"/>
+      <text x="81" y="739.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0369a1" text-anchor="middle">Figma UI/UX</text>
+    </g><g>
+      <rect x="142" y="724" width="106" height="24" rx="12" fill="#e0f2fe"/>
+      <text x="195" y="739.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0369a1" text-anchor="middle">React + TS</text>
+    </g><g>
+      <rect x="256" y="724" width="106" height="24" rx="12" fill="#e0f2fe"/>
+      <text x="309" y="739.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0369a1" text-anchor="middle">Laravel</text>
+    </g><g>
+      <rect x="28" y="756" width="106" height="24" rx="12" fill="#e0f2fe"/>
+      <text x="81" y="771.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0369a1" text-anchor="middle">MySQL</text>
+    </g><g>
+      <rect x="142" y="756" width="106" height="24" rx="12" fill="#e0f2fe"/>
+      <text x="195" y="771.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0369a1" text-anchor="middle">HTML / CSS</text>
+    </g><g>
+      <rect x="256" y="756" width="106" height="24" rx="12" fill="#e0f2fe"/>
+      <text x="309" y="771.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0369a1" text-anchor="middle">Prototyping</text>
+    </g>
+        <g>
+      <rect x="28" y="788" width="334" height="26" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      <g transform="translate(126.1 794.5) scale(0.5417)" fill="none" stroke="#1f2937" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></g>
+      <text x="145.1" y="804.96" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1f2937" text-anchor="start">Buka Prototipe Figma</text>
+    </g>
+      </g>
+    
+      </g>
+      <rect x="0.75" y="0.75" width="388.5" height="842.5" rx="25.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+    </svg>

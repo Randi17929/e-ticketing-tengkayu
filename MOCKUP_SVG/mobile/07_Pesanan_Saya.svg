@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+      <defs>
+      <linearGradient id="m07_bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#f0f9ff"/>
+        <stop offset="100%" stop-color="#dbeafe"/>
+      </linearGradient>
+      <linearGradient id="m07_btn" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0284c7"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="m07_ok" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#059669"/>
+      </linearGradient>
+      <linearGradient id="m07_logo" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="m07_sky" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#bae6fd"/>
+        <stop offset="100%" stop-color="#7dd3fc"/>
+      </linearGradient>
+      <filter id="m07_sh" x="-4%" y="-4%" width="108%" height="114%">
+        <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+      </filter>
+    </defs>
+      <clipPath id="m07_clip"><rect x="0" y="0" width="390" height="844" rx="26"/></clipPath>
+      <g clip-path="url(#m07_clip)">
+        <rect x="0" y="0" width="390" height="844" fill="url(#m07_bg)"/>
+        <g id="MobileHeader">
+        <rect x="0" y="0" width="390" height="88" fill="#ffffff"/>
+        <rect x="0" y="85" width="390" height="3" fill="#0284c7"/>
+        <g id="StatusBar">
+      <text x="24" y="24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">09:41</text>
+      <g transform="translate(318 14)" fill="#0f172a">
+        <rect x="0" y="6" width="3" height="5" rx="0.8"/><rect x="4.5" y="4" width="3" height="7" rx="0.8"/>
+        <rect x="9" y="2" width="3" height="9" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/>
+        <path d="M23 3.5a7.5 7.5 0 0 1 10 0M25 6.2a4.8 4.8 0 0 1 6 0" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="28" cy="9.5" r="1.2"/>
+        <rect x="38" y="1" width="21" height="10" rx="2.5" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+        <rect x="40" y="3" width="15" height="6" rx="1.2"/>
+        <rect x="60" y="4" width="2" height="4" rx="0.8"/>
+      </g>
+    </g>
+        <g transform="translate(16 51) scale(0.9167)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></g>
+        <g transform="translate(52 46) scale(0.6667)">
+      <circle cx="24" cy="24" r="23" fill="#0284c7"/>
+      <circle cx="24" cy="24" r="20.5" fill="url(#m07_logo)" stroke="#bae6fd" stroke-width="1.5"/>
+      <g transform="translate(12.5 12) scale(0.96)" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/>
+      </g>
+    </g>
+        <text x="92" y="67" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="start">E-Ticketing Tengkayu</text>
+        
+        <circle cx="360" cy="62" r="15" fill="url(#m07_btn)" stroke="#e0f2fe" stroke-width="2"/>
+        <text x="360" y="66.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+      </g>
+        
+      <g id="Head">
+        <text x="16" y="118" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#0369a1" text-anchor="start">Pesanan Saya</text>
+        <text x="16" y="136" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Pantau status verifikasi dan buka e-tiket Anda.</text>
+      </g>
+
+      <!-- Active Order Detail Card -->
+      <g id="OrderCard">
+        <rect x="16" y="150" width="358" height="434" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m07_sh)"/>
+        <text x="28" y="178" font-family="Consolas, ui-monospace, monospace" font-size="16.5" font-weight="800" fill="#0369a1" text-anchor="start">TKY-261209-0458</text>
+        <g>
+      <rect x="294" y="160" width="68" height="24" rx="12" fill="#dcfce7"/>
+      <text x="328" y="176.025" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#15803d" text-anchor="middle">Lunas</text>
+    </g>
+        <text x="28" y="198" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">SB. Minsen Express XI · Tarakan → Tanjung Selor</text>
+
+        <!-- Info Grid 2x2 -->
+        <rect x="28" y="212" width="162" height="54" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="38" y="230" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#6b7280" text-anchor="start">Keberangkatan</text>
+        <text x="38" y="250" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="start">09 Des · 07.30 WITA</text>
+
+        <rect x="200" y="212" width="162" height="54" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="210" y="230" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#6b7280" text-anchor="start">Dermaga &amp; Kursi</text>
+        <text x="210" y="250" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="start">Dermaga 1 · A12, A13</text>
+
+        <rect x="28" y="274" width="162" height="54" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="38" y="292" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#6b7280" text-anchor="start">Penumpang</text>
+        <text x="38" y="312" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="start">2 Dewasa</text>
+
+        <rect x="200" y="274" width="162" height="54" rx="8" fill="#f0f9ff" stroke="#e0f2fe"/>
+        <text x="210" y="292" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#6b7280" text-anchor="start">Total Dibayar</text>
+        <text x="210" y="312" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0369a1" text-anchor="start">Rp 290.000</text>
+
+        <!-- Timeline -->
+        <text x="28" y="356" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Riwayat Status</text>
+        
+              <circle cx="36" cy="378" r="5" fill="#059669"/>
+              <line x1="36" y1="384" x2="36" y2="408" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="50" y="376" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="start">E-Tiket terbit · Diverifikasi Admin</text>
+              <text x="50" y="391" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#6b7280" text-anchor="start">08 Des 21:18</text>
+            
+              <circle cx="36" cy="414" r="5" fill="#0284c7"/>
+              <line x1="36" y1="420" x2="36" y2="444" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="50" y="412" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#1f2937" text-anchor="start">Bukti transfer berhasil diunggah</text>
+              <text x="50" y="427" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#6b7280" text-anchor="start">08 Des 21:05</text>
+            
+              <circle cx="36" cy="450" r="5" fill="#0284c7"/>
+              
+              <text x="50" y="448" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#1f2937" text-anchor="start">Pesanan dibuat (kursi A12, A13 ditahan)</text>
+              <text x="50" y="463" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#6b7280" text-anchor="start">08 Des 21:00</text>
+            
+
+        <g>
+      <rect x="28" y="492" width="334" height="42" rx="7" fill="url(#m07_btn)"/>
+      <g transform="translate(111.28999999999999 506) scale(0.5833)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></g>
+      <text x="131.29" y="517.68" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="start">LIHAT &amp; UNDUH E-TIKET</text>
+    </g>
+        <g>
+      <rect x="28" y="542" width="334" height="32" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      <g transform="translate(123.4 551.5) scale(0.5417)" fill="none" stroke="#1f2937" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g>
+      <text x="142.4" y="562.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Kirim Ulang ke Email</text>
+    </g>
+      </g>
+
+      <!-- Another Order in List -->
+      <g id="OtherOrder">
+        <text x="16" y="610" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Pesanan Lainnya</text>
+        <rect x="16" y="622" width="358" height="92" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m07_sh)"/>
+        <text x="28" y="646" font-family="Consolas, ui-monospace, monospace" font-size="14" font-weight="800" fill="#1f2937" text-anchor="start">TKY-261209-1203</text>
+        <g>
+      <rect x="232" y="630" width="130" height="22" rx="11" fill="#fef3c7"/>
+      <text x="297" y="644.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#b45309" text-anchor="middle">Menunggu Verifikasi</text>
+    </g>
+        <text x="28" y="668" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">SB. Borneo Indah 02 · 09 Des 09.00 WITA</text>
+        <text x="28" y="692" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">1 Dewasa · Metode QRIS</text>
+        <text x="360" y="692" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0369a1" text-anchor="end">Rp 145.000</text>
+
+        <rect x="16" y="726" width="358" height="92" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m07_sh)"/>
+        <text x="28" y="750" font-family="Consolas, ui-monospace, monospace" font-size="14" font-weight="800" fill="#1f2937" text-anchor="start">TKY-261208-7711</text>
+        <g>
+      <rect x="292" y="734" width="70" height="22" rx="11" fill="#e0f2fe"/>
+      <text x="327" y="748.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">Selesai</text>
+    </g>
+        <text x="28" y="772" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">SB. Menara Niklas · 08 Des 08.00 WITA</text>
+        <text x="28" y="796" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">3 Dewasa, 1 Bayi · Boarding tercatat</text>
+        <text x="360" y="796" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#1f2937" text-anchor="end">Rp 435.000</text>
+      </g>
+    
+      </g>
+      <rect x="0.75" y="0.75" width="388.5" height="842.5" rx="25.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+    </svg>

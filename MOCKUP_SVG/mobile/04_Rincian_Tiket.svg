@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+      <defs>
+      <linearGradient id="m04_bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#f0f9ff"/>
+        <stop offset="100%" stop-color="#dbeafe"/>
+      </linearGradient>
+      <linearGradient id="m04_btn" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0284c7"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="m04_ok" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#059669"/>
+      </linearGradient>
+      <linearGradient id="m04_logo" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="m04_sky" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#bae6fd"/>
+        <stop offset="100%" stop-color="#7dd3fc"/>
+      </linearGradient>
+      <filter id="m04_sh" x="-4%" y="-4%" width="108%" height="114%">
+        <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+      </filter>
+    </defs>
+      <clipPath id="m04_clip"><rect x="0" y="0" width="390" height="844" rx="26"/></clipPath>
+      <g clip-path="url(#m04_clip)">
+        <rect x="0" y="0" width="390" height="844" fill="url(#m04_bg)"/>
+        <g id="MobileHeader">
+        <rect x="0" y="0" width="390" height="88" fill="#ffffff"/>
+        <rect x="0" y="85" width="390" height="3" fill="#0284c7"/>
+        <g id="StatusBar">
+      <text x="24" y="24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">09:41</text>
+      <g transform="translate(318 14)" fill="#0f172a">
+        <rect x="0" y="6" width="3" height="5" rx="0.8"/><rect x="4.5" y="4" width="3" height="7" rx="0.8"/>
+        <rect x="9" y="2" width="3" height="9" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/>
+        <path d="M23 3.5a7.5 7.5 0 0 1 10 0M25 6.2a4.8 4.8 0 0 1 6 0" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="28" cy="9.5" r="1.2"/>
+        <rect x="38" y="1" width="21" height="10" rx="2.5" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+        <rect x="40" y="3" width="15" height="6" rx="1.2"/>
+        <rect x="60" y="4" width="2" height="4" rx="0.8"/>
+      </g>
+    </g>
+        <g transform="translate(16 51) scale(0.9167)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></g>
+        <g transform="translate(52 46) scale(0.6667)">
+      <circle cx="24" cy="24" r="23" fill="#0284c7"/>
+      <circle cx="24" cy="24" r="20.5" fill="url(#m04_logo)" stroke="#bae6fd" stroke-width="1.5"/>
+      <g transform="translate(12.5 12) scale(0.96)" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/>
+      </g>
+    </g>
+        <text x="92" y="67" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="start">E-Ticketing Tengkayu</text>
+        
+        <circle cx="360" cy="62" r="15" fill="url(#m04_btn)" stroke="#e0f2fe" stroke-width="2"/>
+        <text x="360" y="66.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+      </g>
+        
+      <g id="BackNav">
+        <g transform="translate(16 102) scale(0.7500)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7M19 12H5"/></g>
+        <text x="40" y="116" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0284c7" text-anchor="start">Kembali ke Jadwal Kapal</text>
+      </g>
+
+      <g id="TicketDetailCard">
+        <rect x="16" y="130" width="358" height="536" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m04_sh)"/>
+        <!-- Ship Highlight -->
+        <rect x="28" y="144" width="334" height="68" rx="10" fill="#f0f9ff"/>
+        <rect x="40" y="156" width="44" height="44" rx="10" fill="#e0f2fe"/>
+        <g transform="translate(50 166) scale(1.0000)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.2V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></g>
+        <text x="94" y="174" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="start">SB. Minsen Express XI</text>
+        <text x="94" y="194" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">Speedboat Reguler · Resmi Dishub</text>
+
+        <!-- Key-Value Rows -->
+        <g>
+                  <text x="30" y="240" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Rute</text>
+                  <text x="360" y="240" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="end">Tarakan → Tanjung Selor</text>
+                  <line x1="30" y1="252" x2="360" y2="252" stroke="#e2e8f0" stroke-opacity="0.7"/>
+                </g><g>
+                  <text x="30" y="276" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Tanggal</text>
+                  <text x="360" y="276" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="end">Rabu, 09 Desember 2026</text>
+                  <line x1="30" y1="288" x2="360" y2="288" stroke="#e2e8f0" stroke-opacity="0.7"/>
+                </g><g>
+                  <text x="30" y="312" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Keberangkatan</text>
+                  <text x="360" y="312" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="end">07.30 WITA (Tiba 09.00)</text>
+                  <line x1="30" y1="324" x2="360" y2="324" stroke="#e2e8f0" stroke-opacity="0.7"/>
+                </g><g>
+                  <text x="30" y="348" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Dermaga</text>
+                  <text x="360" y="348" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="end">Dermaga 1 · Pelabuhan Tengkayu</text>
+                  <line x1="30" y1="360" x2="360" y2="360" stroke="#e2e8f0" stroke-opacity="0.7"/>
+                </g><g>
+                  <text x="30" y="384" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Kapasitas Kapal</text>
+                  <text x="360" y="384" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="end">52 kursi (Sisa 24 kursi)</text>
+                  <line x1="30" y1="396" x2="360" y2="396" stroke="#e2e8f0" stroke-opacity="0.7"/>
+                </g><g>
+                  <text x="30" y="420" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Penumpang</text>
+                  <text x="360" y="420" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="end">2 Dewasa</text>
+                  <line x1="30" y1="432" x2="360" y2="432" stroke="#e2e8f0" stroke-opacity="0.7"/>
+                </g><g>
+                  <text x="30" y="456" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Tarif Satuan</text>
+                  <text x="360" y="456" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="end">Rp 145.000 / orang</text>
+                  <line x1="30" y1="468" x2="360" y2="468" stroke="#e2e8f0" stroke-opacity="0.7"/>
+                </g>
+
+        <!-- Facilities / Notes -->
+        <rect x="28" y="502" width="334" height="82" rx="10" fill="#f0fdf4" stroke="#bbf7d0"/>
+        <g transform="translate(40 514) scale(0.7500)" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></g>
+        <text x="66" y="528" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#15803d" text-anchor="start">Termasuk Asuransi Jasa Raharja</text>
+        <text x="40" y="548" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#1f2937" text-anchor="start">• Jaket pelampung tersedia di setiap kursi</text>
+        <text x="40" y="568" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#1f2937" text-anchor="start">• Check-in boarding maks. 30 menit sebelum berangkat</text>
+
+        <!-- Total -->
+        <text x="30" y="622" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="start">Total Pembayaran</text>
+        <text x="360" y="626" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0369a1" text-anchor="end">Rp 290.000</text>
+        <text x="30" y="646" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Harga sudah termasuk retribusi pelabuhan.</text>
+      </g>
+
+      <g>
+      <rect x="16" y="682" width="358" height="46" rx="7" fill="url(#m04_btn)"/>
+      <g transform="translate(97.25 698) scale(0.5833)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></g>
+      <text x="117.25" y="709.68" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="start">LANJUT ISI DATA PEMESANAN</text>
+    </g>
+      <g>
+      <rect x="16" y="738" width="358" height="40" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      
+      <text x="195" y="762.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="middle">Pilih Kapal Lain</text>
+    </g>
+    
+      </g>
+      <rect x="0.75" y="0.75" width="388.5" height="842.5" rx="25.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+    </svg>

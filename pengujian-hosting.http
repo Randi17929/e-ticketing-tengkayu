@@ -1,0 +1,269 @@
+###############################################################################
+# SKRIP PENGUJIAN PRA-HOSTING & PASCA-HOSTING (REST CLIENT)
+# Proyek : E-Ticketing Speedboat Pelabuhan Tengkayu (Kota Tarakan)
+# Cara Pakai:
+#   1. Pasang ekstensi "REST Client" (Huachao Mao / humao.rest-client) di VS Code / Antigravity.
+#   2. Pastikan MySQL Laragon aktif & jalankan `php artisan serve` (untuk uji lokal),
+#      ATAU ganti @baseUrl dan @origin ke domain Hostinger Anda (untuk uji hosting).
+#   3. Klik tulisan "Send Request" di atas setiap blok `###`.
+#   4. REST Client menyimpan Cookie Sesi otomatis setelah langkah Login dijalankan.
+###############################################################################
+
+# =============================================================================
+# PILIH LINGKUNGAN UJI (Aktifkan SALAH SATU: Lokal ATAU Hosting)
+# =============================================================================
+
+# --- [OPSI A] LOKAL (Laragon + php artisan serve) ---
+@baseUrl = http://localhost:8000
+@origin = http://localhost:5173
+
+# --- [OPSI B] HOSTINGER (Hapus tanda # di 2 baris bawah & isi domain asli Anda) ---
+# @baseUrl = https://domainanda.com
+# @origin = https://domainanda.com
+
+# Variabel data uji (sesuaikan tanggal dengan hari ini / besok format YYYY-MM-DD)
+@tanggalUji = 2026-12-15
+@jadwalId = 1
+@adminUser = admin
+@adminPass = admin123
+@petugasUser = petugas
+@petugasPass = petugas123
+@agenUser = agen.andalas
+@agenPass = agen123
+
+
+###############################################################################
+# BAGIAN 1 — HEALTH CHECK & KEAMANAN HOSTING (Wajib Cek Pertama!)
+###############################################################################
+
+### 1.1 Health Check Laravel (Harus HTTP 200: {"status":"up"} atau halaman hijau)
+GET {{baseUrl}}/up
+Accept: application/json
+
+### 1.2 Uji Keamanan File .env di Web Root (Wajib TIDAK menampilkan APP_KEY / DB_PASSWORD!)
+# Di Hostinger harus mengembalikan HTML index.html React atau 404/403, BUKAN isi .env.
+GET {{baseUrl}}/.env
+
+### 1.3 Uji Keamanan Folder Backend (Wajib TIDAK bisa diakses dari publik!)
+GET {{baseUrl}}/backend/.env
+
+### 1.4 Uji Proteksi Tamu Tanpa Login (Harus HTTP 401 Unauthorized)
+GET {{baseUrl}}/api/staf/ringkasan
+Accept: application/json
+Origin: {{origin}}
+
+### 1.5 Uji Proteksi Anti-CSRF Tanpa Token/Origin Valid (Harus HTTP 419 CSRF Mismatch)
+POST {{baseUrl}}/api/auth/staf
+Accept: application/json
+Content-Type: application/json
+Origin: {{origin}}
+
+{
+  "username": "{{adminUser}}",
+  "password": "{{adminPass}}"
+}
+
+
+###############################################################################
+# BAGIAN 2 — ENDPOINT PUBLIK (Tanpa Login)
+###############################################################################
+
+### 2.1 Info Konfigurasi Publik (Cek google_client_id, recaptcha_site_key, login_uji: false di produksi)
+GET {{baseUrl}}/api/info
+Accept: application/json
+
+### 2.2 Daftar Tujuan Pelabuhan & Tarif Resmi
+GET {{baseUrl}}/api/pelabuhan
+Accept: application/json
+
+### 2.3 Cari Jadwal Speedboat Berdasarkan Tanggal & Tujuan
+GET {{baseUrl}}/api/jadwal?tanggal={{tanggalUji}}&tujuan=1
+Accept: application/json
+
+### 2.4 Detail Satu Jadwal Kapal & Sisa Kursi
+GET {{baseUrl}}/api/jadwal/{{jadwalId}}?tanggal={{tanggalUji}}
+Accept: application/json
+
+
+###############################################################################
+# BAGIAN 3 — INISIALISASI SESI SANCTUM & LOGIN STAF (ADMIN)
+###############################################################################
+
+### 3.1 Ambil Cookie Sesi & XSRF-TOKEN dari Laravel Sanctum (Harus HTTP 204 No Content + Set-Cookie)
+GET {{baseUrl}}/sanctum/csrf-cookie
+Accept: application/json
+Origin: {{origin}}
+Referer: {{origin}}/
+
+### 3.2 Login Portal Staf sebagai ADMIN (Harus HTTP 200 & peran: "admin")
+# @name loginAdmin
+POST {{baseUrl}}/api/auth/staf
+Accept: application/json
+Content-Type: application/json
+Origin: {{origin}}
+Referer: {{origin}}/
+Sec-Fetch-Site: same-origin
+
+{
+  "username": "{{adminUser}}",
+  "password": "{{adminPass}}"
+}
+
+### 3.3 Cek Profil Sesi Aktif (Pastikan cookie sesi tersimpan: data.username == "admin")
+GET {{baseUrl}}/api/auth/saya
+Accept: application/json
+Origin: {{origin}}
+Referer: {{origin}}/
+
+
+###############################################################################
+# BAGIAN 4 — PENGUJIAN PORTAL ADMIN & AGEN MITRA (Harus Login Admin dulu di 3.2)
+###############################################################################
+
+### 4.1 Ringkasan Statistik Dashboard Staf
+GET {{baseUrl}}/api/staf/ringkasan
+Accept: application/json
+Origin: {{origin}}
+
+### 4.2 Opsi Dropdown Form (Pelabuhan, Armada, Daftar Agen)
+GET {{baseUrl}}/api/staf/opsi
+Accept: application/json
+Origin: {{origin}}
+
+### 4.3 Daftar Semua Pesanan (Filter opsional: status, kanal, tanggal, q)
+GET {{baseUrl}}/api/staf/pesanan
+Accept: application/json
+Origin: {{origin}}
+
+### 4.4 Buat Booking Manual oleh Admin / Agen Mitra (Harus HTTP 201 Created)
+# @name buatBookingManual
+POST {{baseUrl}}/api/staf/pesanan
+Accept: application/json
+Content-Type: application/json
+Origin: {{origin}}
+Referer: {{origin}}/
+Sec-Fetch-Site: same-origin
+
+{
+  "jadwal_id": {{jadwalId}},
+  "tanggal": "{{tanggalUji}}",
+  "penumpang": [
+    "Randi Pengujian Hosting"
+  ],
+  "jumlah_bayi": 0,
+  "email": "pengujian@contoh.test",
+  "no_hp": "081234567890",
+  "catatan": "Uji booking manual via REST Client"
+}
+
+### 4.5 Detail Pesanan Staf Berdasarkan ID (Otomatis mengambil ID dari 4.4 jika sudah dijalankan)
+@pesananBaruId = {{buatBookingManual.response.body.data.id}}
+@kodeBookingBaru = {{buatBookingManual.response.body.data.kode_booking}}
+
+GET {{baseUrl}}/api/staf/pesanan/{{pesananBaruId}}
+Accept: application/json
+Origin: {{origin}}
+
+### 4.6 Cek Status Keberangkatan Harian
+GET {{baseUrl}}/api/staf/keberangkatan?tanggal={{tanggalUji}}
+Accept: application/json
+Origin: {{origin}}
+
+### 4.7 Laporan Penjualan JSON (Periode Bulan Ini)
+GET {{baseUrl}}/api/staf/laporan?dari=2026-12-01&sampai=2026-12-31
+Accept: application/json
+Origin: {{origin}}
+
+### 4.8 Unduh Laporan Penjualan Excel (.xlsx — Harus HTTP 200 & Content-Type spreadsheetml)
+GET {{baseUrl}}/api/staf/laporan/excel?dari=2026-12-01&sampai=2026-12-31
+Origin: {{origin}}
+
+
+###############################################################################
+# BAGIAN 5 — DATA MASTER (Khusus Admin)
+###############################################################################
+
+### 5.1 Master Pelabuhan & Tarif
+GET {{baseUrl}}/api/staf/master/pelabuhan
+Accept: application/json
+Origin: {{origin}}
+
+### 5.2 Master Armada Speedboat
+GET {{baseUrl}}/api/staf/master/armada
+Accept: application/json
+Origin: {{origin}}
+
+### 5.3 Master Jadwal Rutin
+GET {{baseUrl}}/api/staf/master/jadwal
+Accept: application/json
+Origin: {{origin}}
+
+### 5.4 Master Akun Staf (Admin, Petugas, Agen Mitra)
+GET {{baseUrl}}/api/staf/master/akun
+Accept: application/json
+Origin: {{origin}}
+
+
+###############################################################################
+# BAGIAN 6 — BOARDING, MANIFES & UJI PEMBATASAN PERAN (RBAC)
+###############################################################################
+
+### 6.1 Lihat Manifes Penumpang Lunas pada Tanggal Uji
+GET {{baseUrl}}/api/staf/manifes?tanggal={{tanggalUji}}
+Accept: application/json
+Origin: {{origin}}
+
+### 6.2 Periksa Kode Booking saat Boarding (Kode manual dari langkah 4.4)
+POST {{baseUrl}}/api/staf/boarding/periksa
+Accept: application/json
+Content-Type: application/json
+Origin: {{origin}}
+Referer: {{origin}}/
+Sec-Fetch-Site: same-origin
+
+{
+  "kode": "{{kodeBookingBaru}}"
+}
+
+### 6.3 Login sebagai PETUGAS DERMAGA untuk Uji Pembatasan Hak Akses (RBAC)
+POST {{baseUrl}}/api/auth/staf
+Accept: application/json
+Content-Type: application/json
+Origin: {{origin}}
+Referer: {{origin}}/
+Sec-Fetch-Site: same-origin
+
+{
+  "username": "{{petugasUser}}",
+  "password": "{{petugasPass}}"
+}
+
+### 6.4 Uji Akses Data Master saat Login sebagai Petugas (Harus DITOLAK HTTP 403 Forbidden!)
+GET {{baseUrl}}/api/staf/master/akun
+Accept: application/json
+Origin: {{origin}}
+
+### 6.5 Login sebagai AGEN MITRA (Hanya bisa melihat kapal miliknya sendiri)
+POST {{baseUrl}}/api/auth/staf
+Accept: application/json
+Content-Type: application/json
+Origin: {{origin}}
+Referer: {{origin}}/
+Sec-Fetch-Site: same-origin
+
+{
+  "username": "{{agenUser}}",
+  "password": "{{agenPass}}"
+}
+
+### 6.6 Cek Armada yang Diizinkan untuk Agen Andalas
+GET {{baseUrl}}/api/staf/opsi
+Accept: application/json
+Origin: {{origin}}
+
+### 6.7 Logout / Akhiri Sesi
+POST {{baseUrl}}/api/auth/keluar
+Accept: application/json
+Origin: {{origin}}
+Referer: {{origin}}/
+Sec-Fetch-Site: same-origin

@@ -1,0 +1,31 @@
+# Environment & kredensial sensitif (WAJIB tidak ter-commit)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependensi & hasil build
+vendor/
+**/vendor/
+node_modules/
+**/node_modules/
+FRONTEND_TENGKAYU/dist/
+
+# Paket arsip & folder deploy yang berisi .env / vendor produksi
+deploy_hostinger/backend/
+deploy_hostinger/public_html/
+deploy_hostinger/*.zip
+deploy_infinityfree/
+
+# File upload privat & log Laravel
+BACKEND_TENGKAYU/storage/app/private/bukti/*
+!BACKEND_TENGKAYU/storage/app/private/bukti/.gitignore
+BACKEND_TENGKAYU/storage/logs/*.log
+*.log
+
+# Cache & file sistem/editor
+.phpunit.result.cache
+.DS_Store
+Thumbs.db

@@ -1,0 +1,497 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="1060" viewBox="0 0 1520 1060">
+      <defs>
+        <linearGradient id="boardBg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#072540"/>
+          <stop offset="100%" stop-color="#0b3b60"/>
+        </linearGradient>
+        <filter id="phoneShadow" x="-10%" y="-6%" width="120%" height="116%">
+          <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#020617" flood-opacity="0.45"/>
+        </filter>
+      </defs>
+      <rect width="1520" height="1060" fill="url(#boardBg)"/>
+
+      <!-- Top Presentation Title -->
+      <text x="760" y="56" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">E-Ticketing Speedboat Pelabuhan Tengkayu — Mobile UI Evolution</text>
+      <text x="760" y="82" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#93c5fd" text-anchor="middle">Perbandingan Tahap Perancangan Antarmuka (PAS Interaksi Manusia &amp; Komputer)</text>
+
+      <!-- 1. WIREFRAME -->
+      <g id="Col_Wireframe" transform="translate(88 112)" filter="url(#phoneShadow)">
+        <g id="WireframeScreen">
+      <rect x="0" y="0" width="390" height="844" rx="28" fill="#ffffff"/>
+      <!-- Header Wireframe -->
+      <line x1="0" y1="84" x2="390" y2="84" stroke="#cbd5e1" stroke-width="1.5"/>
+      <g>
+      <rect x="18" y="34" width="72" height="34" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="54" y="55.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Menu</text>
+    </g>
+      <g>
+      <rect x="114" y="34" width="162" height="34" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="195" y="55.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">Logo &amp; Judul</text>
+    </g>
+      <g>
+      <rect x="298" y="34" width="74" height="34" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="335" y="55.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Akun</text>
+    </g>
+
+      <!-- Hero Image Wireframe -->
+      <g>
+      <rect x="18" y="102" width="354" height="118" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+      <line x1="18" y1="102" x2="372" y2="220" stroke="#cbd5e1" stroke-width="1.2"/>
+      <line x1="372" y1="102" x2="18" y2="220" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="129" y="149" width="132" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+                 <text x="195" y="165" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Ilustrasi Speedboat</text>
+    </g>
+      <g>
+      <rect x="18" y="228" width="230" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="133" y="246.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">Heading: Jelajahi Tarakan</text>
+    </g>
+      <g>
+      <rect x="18" y="264" width="354" height="22" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="195" y="279.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Subjudul deskripsi singkat layanan</text>
+    </g>
+
+      <!-- Form Pencarian Wireframe -->
+      <rect x="18" y="302" width="354" height="266" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <text x="32" y="326" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155" text-anchor="start">Form Pencarian Tiket</text>
+      <g>
+      <rect x="32" y="340" width="326" height="36" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="195" y="362.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Input: Dari (Pelabuhan Tengkayu)</text>
+    </g>
+      <g>
+      <rect x="32" y="386" width="326" height="36" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="195" y="408.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Dropdown: Ke (Pilih Tujuan)</text>
+    </g>
+      <g>
+      <rect x="32" y="432" width="158" height="36" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="111" y="454.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Date: Tanggal</text>
+    </g>
+      <g>
+      <rect x="200" y="432" width="158" height="36" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="279" y="454.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Select: Penumpang</text>
+    </g>
+      <rect x="32" y="482" width="326" height="42" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.6"/>
+      <text x="195" y="508" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">[ CTA BUTTON: CARI TIKET ]</text>
+      <text x="195" y="552" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle">Validasi H-0 s.d. H+7 · Tutup 60 mnt sebelum berangkat</text>
+
+      <!-- Layanan Cepat Wireframe -->
+      <rect x="18" y="584" width="354" height="114" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <text x="32" y="608" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155" text-anchor="start">Layanan Cepat</text>
+      <g>
+      <rect x="32" y="618" width="326" height="32" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="195" y="638.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Button: Cek Pesanan / Upload Bukti</text>
+    </g>
+      <g>
+      <rect x="32" y="656" width="326" height="30" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="195" y="675.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Button: Portal Admin / Agen Mitra</text>
+    </g>
+
+      <!-- Tarif Populer Wireframe -->
+      <rect x="18" y="712" width="354" height="110" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+      <text x="32" y="734" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155" text-anchor="start">Daftar Tarif Populer</text>
+      <g>
+      <rect x="32" y="746" width="102" height="58" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="83" y="779.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Rute 1</text>
+    </g>
+      <g>
+      <rect x="144" y="746" width="102" height="58" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="195" y="779.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Rute 2</text>
+    </g>
+      <g>
+      <rect x="256" y="746" width="102" height="58" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+      <text x="307" y="779.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="middle">Rute 3</text>
+    </g>
+    </g>
+      </g>
+      <text x="283" y="1002" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="800" fill="#ffffff" text-anchor="middle">Wireframe</text>
+      <text x="283" y="1028" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#93c5fd" text-anchor="middle">Struktur tata letak &amp; hierarki informasi (Low-Fidelity)</text>
+
+      <!-- 2. MOCKUP -->
+      <g id="Col_Mockup" transform="translate(565 112)" filter="url(#phoneShadow)">
+        
+      <defs>
+      <linearGradient id="cmp_m_bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#f0f9ff"/>
+        <stop offset="100%" stop-color="#dbeafe"/>
+      </linearGradient>
+      <linearGradient id="cmp_m_btn" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0284c7"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="cmp_m_ok" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#059669"/>
+      </linearGradient>
+      <linearGradient id="cmp_m_logo" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="cmp_m_sky" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#bae6fd"/>
+        <stop offset="100%" stop-color="#7dd3fc"/>
+      </linearGradient>
+      <filter id="cmp_m_sh" x="-4%" y="-4%" width="108%" height="114%">
+        <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+      </filter>
+    </defs>
+      <clipPath id="cmp_m_clip"><rect x="0" y="0" width="390" height="844" rx="26"/></clipPath>
+      <g clip-path="url(#cmp_m_clip)">
+        <rect x="0" y="0" width="390" height="844" fill="url(#cmp_m_bg)"/>
+        <g id="cmp_m_MobileHeader">
+        <rect x="0" y="0" width="390" height="88" fill="#ffffff"/>
+        <rect x="0" y="85" width="390" height="3" fill="#0284c7"/>
+        <g id="cmp_m_StatusBar">
+      <text x="24" y="24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">09:41</text>
+      <g transform="translate(318 14)" fill="#0f172a">
+        <rect x="0" y="6" width="3" height="5" rx="0.8"/><rect x="4.5" y="4" width="3" height="7" rx="0.8"/>
+        <rect x="9" y="2" width="3" height="9" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/>
+        <path d="M23 3.5a7.5 7.5 0 0 1 10 0M25 6.2a4.8 4.8 0 0 1 6 0" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="28" cy="9.5" r="1.2"/>
+        <rect x="38" y="1" width="21" height="10" rx="2.5" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+        <rect x="40" y="3" width="15" height="6" rx="1.2"/>
+        <rect x="60" y="4" width="2" height="4" rx="0.8"/>
+      </g>
+    </g>
+        <g transform="translate(16 51) scale(0.9167)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></g>
+        <g transform="translate(52 46) scale(0.6667)">
+      <circle cx="24" cy="24" r="23" fill="#0284c7"/>
+      <circle cx="24" cy="24" r="20.5" fill="url(#cmp_m_logo)" stroke="#bae6fd" stroke-width="1.5"/>
+      <g transform="translate(12.5 12) scale(0.96)" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/>
+      </g>
+    </g>
+        <text x="92" y="67" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="start">E-Ticketing Tengkayu</text>
+        
+        <circle cx="360" cy="62" r="15" fill="url(#cmp_m_btn)" stroke="#e0f2fe" stroke-width="2"/>
+        <text x="360" y="66.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+      </g>
+        
+      <!-- Hero Banner -->
+      <g id="cmp_m_HeroCard">
+        <rect x="16" y="102" width="358" height="168" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#cmp_m_sh)"/>
+        <clipPath id="cmp_m_hc"><rect x="16" y="102" width="358" height="96" rx="14"/></clipPath>
+        <g clip-path="url(#cmp_m_hc)"><g transform="translate(16 102) scale(0.7160 0.3857)">
+      <rect width="500" height="280" fill="url(#cmp_m_sky)"/>
+      <circle cx="400" cy="68" r="34" fill="#fde68a"/>
+      <path d="M205 86 H330 Q334 86 336 90 L357 130 H185 L200 90 Q202 86 205 86 Z" fill="#0284c7"/>
+      <g fill="#e0f2fe">
+        <rect x="209" y="98" width="23" height="19" rx="4"/><rect x="243" y="98" width="23" height="19" rx="4"/>
+        <rect x="277" y="98" width="23" height="19" rx="4"/><rect x="311" y="98" width="23" height="19" rx="4"/>
+      </g>
+      <path d="M120 130 H416 L382 160 H102 Z" fill="#ffffff"/>
+      <path d="M112 141 H380" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+      <path d="M102 160 H382 L374 176 H110 Z" fill="#0369a1"/>
+      <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity=".95">
+        <path d="M-20 192 q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+        <path d="M-20 218 q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+        <path d="M-20 244 q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+      </g>
+    </g></g>
+        <rect x="16" y="186" width="358" height="14" fill="#ffffff"/>
+        <text x="32" y="224" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0369a1" text-anchor="start">Jelajahi Tarakan</text>
+        <text x="32" y="246" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="start">Pesan tiket speedboat lebih mudah dan cepat.</text>
+      </g>
+
+      <!-- Form Pencarian -->
+      <g id="cmp_m_SearchCard">
+        <rect x="16" y="282" width="358" height="294" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#cmp_m_sh)"/>
+        <g transform="translate(30 298) scale(0.7500)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g>
+        <text x="54" y="313" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1f2937" text-anchor="start">Pencarian Tiket Speedboat</text>
+        <line x1="30" y1="324" x2="360" y2="324" stroke="#e2e8f0"/>
+
+        <text x="30" y="344" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Dari (Asal)</text>
+        <g>
+      <rect x="30" y="350" width="330" height="38" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <g transform="translate(41 361) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+      <text x="66" y="373.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2937" text-anchor="start">Pelabuhan Tengkayu, Tarakan</text>
+      
+    </g>
+
+        <text x="30" y="405" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Ke (Tujuan)</text>
+        <g>
+      <rect x="30" y="411" width="330" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <g transform="translate(41 422) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.2V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></g>
+      <text x="66" y="434.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2937" text-anchor="start">Tanjung Selor (Rp 145.000)</text>
+      <g transform="translate(334 422) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g>
+    </g>
+
+        <text x="30" y="466" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Tanggal Berangkat</text>
+        <g>
+      <rect x="30" y="472" width="160" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <g transform="translate(41 483) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></g>
+      <text x="66" y="495.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2937" text-anchor="start">09/12/2026</text>
+      
+    </g>
+
+        <text x="200" y="466" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Penumpang</text>
+        <g>
+      <rect x="200" y="472" width="160" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <g transform="translate(211 483) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></g>
+      <text x="236" y="495.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2937" text-anchor="start">2 Dewasa</text>
+      <g transform="translate(334 483) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g>
+    </g>
+
+        <g>
+      <rect x="30" y="524" width="330" height="40" rx="7" fill="url(#cmp_m_btn)"/>
+      <g transform="translate(149.9 537) scale(0.5833)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g>
+      <text x="169.9" y="548.68" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="start">CARI TIKET</text>
+    </g>
+      </g>
+
+      <!-- Layanan Cepat -->
+      <g id="cmp_m_QuickServices">
+        <rect x="16" y="588" width="358" height="118" rx="14" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5" filter="url(#cmp_m_sh)"/>
+        <g transform="translate(30 602) scale(0.7083)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></g>
+        <text x="52" y="616" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Layanan Cepat</text>
+        <g>
+      <rect x="30" y="628" width="330" height="34" rx="7" fill="url(#cmp_m_ok)"/>
+      <g transform="translate(101.25999999999999 638.5) scale(0.5417)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></g>
+      <text x="120.25999999999999" y="649.32" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="start">Cek Pesanan / Upload Bukti</text>
+    </g>
+        <g>
+      <rect x="30" y="668" width="330" height="30" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      <g transform="translate(107.875 676.5) scale(0.5417)" fill="none" stroke="#1f2937" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g>
+      <text x="126.875" y="687.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Portal Admin / Agen Mitra</text>
+    </g>
+      </g>
+
+      <!-- Tarif Reguler Populer -->
+      <g id="cmp_m_PopularFares">
+        <rect x="16" y="718" width="358" height="110" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#cmp_m_sh)"/>
+        <g transform="translate(30 732) scale(0.7083)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></g>
+        <text x="52" y="746" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="start">Tarif Reguler Populer</text>
+        
+              <g transform="translate(30 756) scale(0.5833)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+              <text x="48" y="767" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Pulau Bunyu</text>
+              <text x="358" y="767" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1" text-anchor="end">Rp 120.000</text>
+            
+              <g transform="translate(30 778) scale(0.5833)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+              <text x="48" y="789" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Tanjung Selor</text>
+              <text x="358" y="789" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1" text-anchor="end">Rp 145.000</text>
+            
+              <g transform="translate(30 800) scale(0.5833)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+              <text x="48" y="811" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Tideng Pale / KTT</text>
+              <text x="358" y="811" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1" text-anchor="end">Rp 235.000</text>
+            
+      </g>
+    
+      </g>
+      <rect x="0.75" y="0.75" width="388.5" height="842.5" rx="25.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+    
+      </g>
+      <text x="760" y="1002" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="800" fill="#ffffff" text-anchor="middle">Mockup</text>
+      <text x="760" y="1028" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#93c5fd" text-anchor="middle">Visual warna, tipografi, ikon &amp; komponen akhir (High-Fidelity)</text>
+
+      <!-- 3. PROTOTYPE (inside realistic iPhone bezel + interactive hotspot overlays) -->
+      <g id="Col_Prototype" transform="translate(1030 98)" filter="url(#phoneShadow)">
+        <!-- Outer iPhone Bezel -->
+        <rect x="0" y="0" width="414" height="872" rx="46" fill="#0f172a" stroke="#475569" stroke-width="3"/>
+        <rect x="6" y="6" width="402" height="860" rx="41" fill="#1e293b"/>
+        <!-- Side buttons -->
+        <rect x="-4" y="150" width="4" height="36" rx="2" fill="#334155"/>
+        <rect x="-4" y="206" width="4" height="58" rx="2" fill="#334155"/>
+        <rect x="-4" y="276" width="4" height="58" rx="2" fill="#334155"/>
+        <rect x="414" y="220" width="4" height="84" rx="2" fill="#334155"/>
+        <!-- Screen Content -->
+        <g transform="translate(12 14)">
+          
+      <defs>
+      <linearGradient id="cmp_p_bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#f0f9ff"/>
+        <stop offset="100%" stop-color="#dbeafe"/>
+      </linearGradient>
+      <linearGradient id="cmp_p_btn" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0284c7"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="cmp_p_ok" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#059669"/>
+      </linearGradient>
+      <linearGradient id="cmp_p_logo" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="cmp_p_sky" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#bae6fd"/>
+        <stop offset="100%" stop-color="#7dd3fc"/>
+      </linearGradient>
+      <filter id="cmp_p_sh" x="-4%" y="-4%" width="108%" height="114%">
+        <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+      </filter>
+    </defs>
+      <clipPath id="cmp_p_clip"><rect x="0" y="0" width="390" height="844" rx="26"/></clipPath>
+      <g clip-path="url(#cmp_p_clip)">
+        <rect x="0" y="0" width="390" height="844" fill="url(#cmp_p_bg)"/>
+        <g id="cmp_p_MobileHeader">
+        <rect x="0" y="0" width="390" height="88" fill="#ffffff"/>
+        <rect x="0" y="85" width="390" height="3" fill="#0284c7"/>
+        <g id="cmp_p_StatusBar">
+      <text x="24" y="24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">09:41</text>
+      <g transform="translate(318 14)" fill="#0f172a">
+        <rect x="0" y="6" width="3" height="5" rx="0.8"/><rect x="4.5" y="4" width="3" height="7" rx="0.8"/>
+        <rect x="9" y="2" width="3" height="9" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/>
+        <path d="M23 3.5a7.5 7.5 0 0 1 10 0M25 6.2a4.8 4.8 0 0 1 6 0" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="28" cy="9.5" r="1.2"/>
+        <rect x="38" y="1" width="21" height="10" rx="2.5" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+        <rect x="40" y="3" width="15" height="6" rx="1.2"/>
+        <rect x="60" y="4" width="2" height="4" rx="0.8"/>
+      </g>
+    </g>
+        <g transform="translate(16 51) scale(0.9167)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></g>
+        <g transform="translate(52 46) scale(0.6667)">
+      <circle cx="24" cy="24" r="23" fill="#0284c7"/>
+      <circle cx="24" cy="24" r="20.5" fill="url(#cmp_p_logo)" stroke="#bae6fd" stroke-width="1.5"/>
+      <g transform="translate(12.5 12) scale(0.96)" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/>
+      </g>
+    </g>
+        <text x="92" y="67" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="start">E-Ticketing Tengkayu</text>
+        
+        <circle cx="360" cy="62" r="15" fill="url(#cmp_p_btn)" stroke="#e0f2fe" stroke-width="2"/>
+        <text x="360" y="66.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+      </g>
+        
+      <!-- Hero Banner -->
+      <g id="cmp_p_HeroCard">
+        <rect x="16" y="102" width="358" height="168" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#cmp_p_sh)"/>
+        <clipPath id="cmp_p_hc"><rect x="16" y="102" width="358" height="96" rx="14"/></clipPath>
+        <g clip-path="url(#cmp_p_hc)"><g transform="translate(16 102) scale(0.7160 0.3857)">
+      <rect width="500" height="280" fill="url(#cmp_p_sky)"/>
+      <circle cx="400" cy="68" r="34" fill="#fde68a"/>
+      <path d="M205 86 H330 Q334 86 336 90 L357 130 H185 L200 90 Q202 86 205 86 Z" fill="#0284c7"/>
+      <g fill="#e0f2fe">
+        <rect x="209" y="98" width="23" height="19" rx="4"/><rect x="243" y="98" width="23" height="19" rx="4"/>
+        <rect x="277" y="98" width="23" height="19" rx="4"/><rect x="311" y="98" width="23" height="19" rx="4"/>
+      </g>
+      <path d="M120 130 H416 L382 160 H102 Z" fill="#ffffff"/>
+      <path d="M112 141 H380" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+      <path d="M102 160 H382 L374 176 H110 Z" fill="#0369a1"/>
+      <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity=".95">
+        <path d="M-20 192 q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+        <path d="M-20 218 q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+        <path d="M-20 244 q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+      </g>
+    </g></g>
+        <rect x="16" y="186" width="358" height="14" fill="#ffffff"/>
+        <text x="32" y="224" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0369a1" text-anchor="start">Jelajahi Tarakan</text>
+        <text x="32" y="246" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="start">Pesan tiket speedboat lebih mudah dan cepat.</text>
+      </g>
+
+      <!-- Form Pencarian -->
+      <g id="cmp_p_SearchCard">
+        <rect x="16" y="282" width="358" height="294" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#cmp_p_sh)"/>
+        <g transform="translate(30 298) scale(0.7500)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g>
+        <text x="54" y="313" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1f2937" text-anchor="start">Pencarian Tiket Speedboat</text>
+        <line x1="30" y1="324" x2="360" y2="324" stroke="#e2e8f0"/>
+
+        <text x="30" y="344" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Dari (Asal)</text>
+        <g>
+      <rect x="30" y="350" width="330" height="38" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <g transform="translate(41 361) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+      <text x="66" y="373.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2937" text-anchor="start">Pelabuhan Tengkayu, Tarakan</text>
+      
+    </g>
+
+        <text x="30" y="405" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Ke (Tujuan)</text>
+        <g>
+      <rect x="30" y="411" width="330" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <g transform="translate(41 422) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.2V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></g>
+      <text x="66" y="434.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2937" text-anchor="start">Tanjung Selor (Rp 145.000)</text>
+      <g transform="translate(334 422) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g>
+    </g>
+
+        <text x="30" y="466" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Tanggal Berangkat</text>
+        <g>
+      <rect x="30" y="472" width="160" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <g transform="translate(41 483) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></g>
+      <text x="66" y="495.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2937" text-anchor="start">09/12/2026</text>
+      
+    </g>
+
+        <text x="200" y="466" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Penumpang</text>
+        <g>
+      <rect x="200" y="472" width="160" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <g transform="translate(211 483) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></g>
+      <text x="236" y="495.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2937" text-anchor="start">2 Dewasa</text>
+      <g transform="translate(334 483) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g>
+    </g>
+
+        <g>
+      <rect x="30" y="524" width="330" height="40" rx="7" fill="url(#cmp_p_btn)"/>
+      <g transform="translate(149.9 537) scale(0.5833)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g>
+      <text x="169.9" y="548.68" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="start">CARI TIKET</text>
+    </g>
+      </g>
+
+      <!-- Layanan Cepat -->
+      <g id="cmp_p_QuickServices">
+        <rect x="16" y="588" width="358" height="118" rx="14" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5" filter="url(#cmp_p_sh)"/>
+        <g transform="translate(30 602) scale(0.7083)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></g>
+        <text x="52" y="616" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Layanan Cepat</text>
+        <g>
+      <rect x="30" y="628" width="330" height="34" rx="7" fill="url(#cmp_p_ok)"/>
+      <g transform="translate(101.25999999999999 638.5) scale(0.5417)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></g>
+      <text x="120.25999999999999" y="649.32" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="start">Cek Pesanan / Upload Bukti</text>
+    </g>
+        <g>
+      <rect x="30" y="668" width="330" height="30" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      <g transform="translate(107.875 676.5) scale(0.5417)" fill="none" stroke="#1f2937" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g>
+      <text x="126.875" y="687.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="start">Portal Admin / Agen Mitra</text>
+    </g>
+      </g>
+
+      <!-- Tarif Reguler Populer -->
+      <g id="cmp_p_PopularFares">
+        <rect x="16" y="718" width="358" height="110" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#cmp_p_sh)"/>
+        <g transform="translate(30 732) scale(0.7083)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></g>
+        <text x="52" y="746" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="start">Tarif Reguler Populer</text>
+        
+              <g transform="translate(30 756) scale(0.5833)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+              <text x="48" y="767" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Pulau Bunyu</text>
+              <text x="358" y="767" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1" text-anchor="end">Rp 120.000</text>
+            
+              <g transform="translate(30 778) scale(0.5833)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+              <text x="48" y="789" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Tanjung Selor</text>
+              <text x="358" y="789" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1" text-anchor="end">Rp 145.000</text>
+            
+              <g transform="translate(30 800) scale(0.5833)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+              <text x="48" y="811" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Tideng Pale / KTT</text>
+              <text x="358" y="811" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0369a1" text-anchor="end">Rp 235.000</text>
+            
+      </g>
+    
+      </g>
+      <rect x="0.75" y="0.75" width="388.5" height="842.5" rx="25.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+    
+          <!-- Dynamic Island Notch -->
+          <rect x="135" y="10" width="120" height="24" rx="12" fill="#0f172a"/>
+          <circle cx="234" cy="22" r="5" fill="#1e293b"/>
+          <!-- Home Indicator -->
+          <rect x="132" y="830" width="126" height="5" rx="2.5" fill="#0f172a" opacity="0.75"/>
+
+          <!-- Interactive Prototype Hotspot Badges -->
+          <g id="PrototypeHotspots">
+            <!-- Hotspot 1: Cari Tiket -->
+            <rect x="27" y="521" width="336" height="46" rx="9" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="5 3"/>
+            <circle cx="354" cy="526" r="11" fill="#f59e0b" stroke="#fff" stroke-width="2"/>
+            <text x="354" y="530" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+            <g>
+      <rect x="214" y="494" width="152" height="22" rx="11" fill="#f59e0b"/>
+      <text x="290" y="508.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">Tap → Jadwal Kapal</text>
+    </g>
+
+            <!-- Hotspot 2: Cek Pesanan -->
+            <rect x="27" y="625" width="336" height="40" rx="9" fill="none" stroke="#10b981" stroke-width="2.2" stroke-dasharray="5 3"/>
+            <circle cx="354" cy="630" r="11" fill="#10b981" stroke="#fff" stroke-width="2"/>
+            <text x="354" y="634" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+
+            <!-- Hotspot 3: Portal Admin -->
+            <rect x="27" y="665" width="336" height="36" rx="9" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 3"/>
+            <circle cx="354" cy="670" r="11" fill="#0284c7" stroke="#fff" stroke-width="2"/>
+            <text x="354" y="674" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+          </g>
+        </g>
+      </g>
+      <text x="1237" y="1002" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="800" fill="#ffffff" text-anchor="middle">Prototype</text>
+      <text x="1237" y="1028" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#93c5fd" text-anchor="middle">Simulasi perangkat &amp; alur klik interaktif antar halaman (Figma)</text>
+    </svg>

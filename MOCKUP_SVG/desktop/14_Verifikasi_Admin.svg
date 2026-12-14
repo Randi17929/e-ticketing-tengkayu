@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1020" viewBox="0 0 1440 1020">
+      <defs>
+      <linearGradient id="d14_bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#f0f9ff"/>
+        <stop offset="100%" stop-color="#dbeafe"/>
+      </linearGradient>
+      <linearGradient id="d14_btn" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0284c7"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="d14_ok" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#059669"/>
+      </linearGradient>
+      <linearGradient id="d14_logo" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="d14_sky" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#bae6fd"/>
+        <stop offset="100%" stop-color="#7dd3fc"/>
+      </linearGradient>
+      <filter id="d14_sh" x="-4%" y="-4%" width="108%" height="114%">
+        <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+      </filter>
+    </defs>
+      <rect x="0" y="0" width="1440" height="1020" fill="url(#d14_bg)"/>
+      <!-- Header Portal -->
+      <g id="Header">
+        <rect x="0" y="0" width="1440" height="82" fill="#ffffff"/>
+        <rect x="0" y="79" width="1440" height="3" fill="#0284c7"/>
+        <g transform="translate(28 28) scale(1.0000)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></g>
+        <g transform="translate(552 16) scale(1.0000)">
+      <circle cx="24" cy="24" r="23" fill="#0284c7"/>
+      <circle cx="24" cy="24" r="20.5" fill="url(#d14_logo)" stroke="#bae6fd" stroke-width="1.5"/>
+      <g transform="translate(12.5 12) scale(0.96)" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/>
+      </g>
+    </g>
+        <text x="612" y="47" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0284c7" text-anchor="start">Portal E-Ticketing Tengkayu</text>
+        <g>
+      <rect x="1296" y="29" width="64" height="24" rx="12" fill="#e0f2fe"/>
+      <text x="1328" y="44.85" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">ADMIN</text>
+    </g>
+        <circle cx="1392" cy="41" r="20" fill="url(#d14_btn)" stroke="#e0f2fe" stroke-width="2.5"/>
+        <text x="1392" y="46" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">AP</text>
+      </g>
+      <!-- Sticky Admin Nav -->
+      <g id="AdminNav">
+        <rect x="0" y="82" width="1440" height="50" fill="#ffffff"/>
+        <line x1="0" y1="132" x2="1440" y2="132" stroke="#e2e8f0" stroke-width="1"/>
+        <g>
+              <g transform="translate(130 99) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></g>
+              <text x="152" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6b7280" text-anchor="start">Dashboard</text>
+              
+              
+            </g><g>
+              <g transform="translate(248.2 99) scale(0.6667)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>
+              <text x="270.2" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0284c7" text-anchor="start">Verifikasi</text>
+              <rect x="350.2" y="99" width="20" height="17" rx="8.5" fill="#dc2626"/>
+                         <text x="360.2" y="111.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+              <rect x="242.2" y="129" width="136" height="3" rx="1.5" fill="#0284c7"/>
+            </g><g>
+              <g transform="translate(396.2 99) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></g>
+              <text x="418.2" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6b7280" text-anchor="start">Pesanan</text>
+              
+              
+            </g><g>
+              <g transform="translate(498.79999999999995 99) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></g>
+              <text x="520.8" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6b7280" text-anchor="start">Booking</text>
+              
+              
+            </g><g>
+              <g transform="translate(601.4 99) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g>
+              <text x="623.4" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6b7280" text-anchor="start">Keberangkatan</text>
+              
+              
+            </g><g>
+              <g transform="translate(750.8 99) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3M21 21v.01M12 7v3a2 2 0 0 1-2 2H7M3 12h.01M12 3h.01M12 16v.01M16 12h1M21 12v.01M12 21v-1"/></g>
+              <text x="772.8" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6b7280" text-anchor="start">Scan QR</text>
+              
+              
+            </g><g>
+              <g transform="translate(853.4 99) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></g>
+              <text x="875.4" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6b7280" text-anchor="start">Manifes</text>
+              
+              
+            </g><g>
+              <g transform="translate(956 99) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M16 13H8M16 17H8M10 9H8"/></g>
+              <text x="978" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6b7280" text-anchor="start">Laporan</text>
+              
+              
+            </g><g>
+              <g transform="translate(1058.6 99) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.2V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></g>
+              <text x="1080.6" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6b7280" text-anchor="start">Data Master</text>
+              
+              
+            </g>
+        <g transform="translate(1246 99) scale(0.6667)" fill="none" stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></g>
+        <text x="1268" y="112" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6b7280" text-anchor="start">Keluar</text>
+      </g>
+      
+      <g id="PageTitle">
+        <text x="120" y="178" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#0369a1" text-anchor="start">Verifikasi Pembayaran &amp; Setoran</text>
+        <text x="120" y="202" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b7280" text-anchor="start">Periksa kesesuaian nominal, rekening tujuan, dan kejelasan bukti sebelum menerbitkan e-tiket.</text>
+        <g>
+      <rect x="1186" y="158" width="134" height="38" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      <g transform="translate(1207.9 170) scale(0.5833)" fill="none" stroke="#1f2937" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></g>
+      <text x="1227.9" y="181.68" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Muat Ulang</text>
+    </g>
+      </g>
+
+      <!-- Tabs -->
+      <g id="FilterTabs">
+        <g>
+      <rect x="120" y="224" width="180" height="36" rx="7" fill="url(#d14_btn)"/>
+      
+      <text x="210" y="246.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">Online Menunggu (1)</text>
+    </g>
+        <g>
+      <rect x="310" y="224" width="190" height="36" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      
+      <text x="405" y="246.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="middle">Setoran Agen (1)</text>
+    </g>
+      </g>
+
+      <!-- Left Queue Panel -->
+      <g id="AntreanKiri">
+        <rect x="120" y="276" width="350" height="664" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#d14_sh)"/>
+        <text x="140" y="310" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2937" text-anchor="start">Daftar Antrean (2)</text>
+        <!-- Active Queue Item -->
+        <rect x="136" y="328" width="318" height="96" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+        <text x="150" y="352" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0369a1" text-anchor="start">TKY-261209-1203</text>
+        <g>
+      <rect x="378" y="336" width="62" height="22" rx="11" fill="#e0f2fe"/>
+      <text x="409" y="350.85" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">QRIS</text>
+    </g>
+        <text x="150" y="375" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start">Budi Santoso · 1 Dewasa</text>
+        <text x="150" y="396" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="start">SB. Minsen Express XI · Rp 145.000</text>
+        <text x="150" y="414" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">Diunggah 08 Des 21:40 WITA</text>
+
+        <!-- Second Queue Item -->
+        <rect x="136" y="438" width="318" height="96" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+        <text x="150" y="462" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1f2937" text-anchor="start">TKY-261218-5520</text>
+        <g>
+      <rect x="356" y="446" width="84" height="22" rx="11" fill="#fef3c7"/>
+      <text x="398" y="460.85" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#b45309" text-anchor="middle">Setoran</text>
+    </g>
+        <text x="150" y="485" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start">Agen Andalas · 2 Dewasa</text>
+        <text x="150" y="506" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="start">SB. Andalas VII · Rp 290.000</text>
+        <text x="150" y="524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">Diunggah 08 Des 20:15 WITA</text>
+      </g>
+
+      <!-- Right Detail & Proof Panel -->
+      <g id="DetailVerifikasi">
+        <rect x="490" y="276" width="830" height="664" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#d14_sh)"/>
+        <text x="516" y="314" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#0369a1" text-anchor="start">TKY-261209-1203</text>
+        <g>
+      <rect x="710" y="294" width="156" height="26" rx="13" fill="#fef3c7"/>
+      <text x="788" y="311.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">Menunggu Verifikasi</text>
+    </g>
+        <text x="516" y="336" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Budi Santoso · budi.santoso@gmail.com · 0812-3456-7890</text>
+        <line x1="516" y1="354" x2="1294" y2="354" stroke="#e2e8f0" stroke-width="1"/>
+
+        <!-- Proof Preview Box -->
+        <rect x="516" y="372" width="380" height="460" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+        <rect x="566" y="400" width="280" height="390" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+        <circle cx="706" cy="456" r="24" fill="#dcfce7"/>
+        <g transform="translate(694 444) scale(1.0000)" fill="none" stroke="#059669" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></g>
+        <text x="706" y="504" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#15803d" text-anchor="middle">Pembayaran Berhasil</text>
+        <text x="706" y="536" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#1f2937" text-anchor="middle">Rp 145.000</text>
+        <line x1="590" y1="560" x2="822" y2="560" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+        <text x="594" y="590" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Merchant</text>
+        <text x="818" y="590" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="end">E-Ticketing Tengkayu</text>
+        <text x="594" y="618" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Metode</text>
+        <text x="818" y="618" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="end">QRIS</text>
+        <text x="594" y="646" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Ref. Transaksi</text>
+        <text x="818" y="646" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700" fill="#1f2937" text-anchor="end">QR202612089912</text>
+        <text x="594" y="674" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Waktu</text>
+        <text x="818" y="674" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937" text-anchor="end">08 Des 2026 21:39</text>
+        <g>
+      <rect x="636" y="728" width="140" height="26" rx="13" fill="#f0f9ff"/>
+      <text x="706" y="745.025" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1" text-anchor="middle">Bukti Pembayaran</text>
+    </g>
+
+        <!-- Right Info & Actions -->
+        <g id="InfoKanan">
+          <rect x="916" y="372" width="378" height="172" rx="10" fill="#f0f9ff" stroke="#e0f2fe" stroke-width="1"/>
+          <text x="934" y="400" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0369a1" text-anchor="start">Rincian Transaksi</text>
+          <text x="934" y="428" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="start">Kapal</text>
+          <text x="1276" y="428" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="end">SB. Minsen Express XI</text>
+          <text x="934" y="454" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="start">Rute &amp; Jadwal</text>
+          <text x="1276" y="454" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="end">Tanjung Selor · 09 Des 07:30</text>
+          <text x="934" y="480" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="start">Penumpang</text>
+          <text x="1276" y="480" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1f2937" text-anchor="end">1 Dewasa (Kursi A05)</text>
+          <text x="934" y="514" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Total Wajib Bayar</text>
+          <text x="1276" y="516" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#0369a1" text-anchor="end">Rp 145.000</text>
+
+          <!-- Checklist -->
+          <text x="916" y="574" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2937" text-anchor="start">Checklist Pemeriksaan</text>
+          
+                <g transform="translate(916 588) scale(0.7083)" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>
+                <text x="940" y="601" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start">Nominal transfer sesuai total tagihan (Rp 145.000)</text>
+              
+                <g transform="translate(916 618) scale(0.7083)" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>
+                <text x="940" y="631" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start">Rekening / merchant tujuan benar</text>
+              
+                <g transform="translate(916 648) scale(0.7083)" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>
+                <text x="940" y="661" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start">Tanggal &amp; waktu transaksi valid</text>
+              
+                <g transform="translate(916 678) scale(0.7083)" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>
+                <text x="940" y="691" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2937" text-anchor="start">Gambar bukti jelas dan bukan duplikat</text>
+              
+
+          <!-- Approve / Reject Buttons -->
+          <g>
+      <rect x="916" y="728" width="378" height="46" rx="7" fill="url(#d14_ok)"/>
+      <g transform="translate(992.44 743.5) scale(0.6250)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>
+      <text x="1013.44" y="756.04" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="start">Setujui &amp; Terbitkan E-Tiket</text>
+    </g>
+          <g>
+      <rect x="916" y="786" width="378" height="44" rx="7" fill="#dc2626"/>
+      <g transform="translate(1014.56 800.75) scale(0.6042)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></g>
+      <text x="1035.06" y="812.86" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#fff" text-anchor="start">Tolak Bukti Pembayaran</text>
+    </g>
+          <text x="916" y="858" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">Jika disetujui, status pesanan menjadi Lunas dan</text>
+          <text x="916" y="876" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">e-tiket dikirim otomatis ke email penumpang.</text>
+        </g>
+      </g>
+    
+      <!-- Footer -->
+      <g id="Footer">
+        <text x="720" y="986" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6b7280" text-anchor="middle">© 2026 - Rancang Bangun Sistem Informasi E-Ticketing Speedboat</text>
+        <text x="720" y="1004" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="middle">Pelabuhan Tengkayu I Tarakan · Teknik Komputer</text>
+      </g>
+    </svg>

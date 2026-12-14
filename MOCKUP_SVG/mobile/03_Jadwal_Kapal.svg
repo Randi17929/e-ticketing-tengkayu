@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+      <defs>
+      <linearGradient id="m03_bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#f0f9ff"/>
+        <stop offset="100%" stop-color="#dbeafe"/>
+      </linearGradient>
+      <linearGradient id="m03_btn" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0284c7"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="m03_ok" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#10b981"/>
+        <stop offset="100%" stop-color="#059669"/>
+      </linearGradient>
+      <linearGradient id="m03_logo" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#0369a1"/>
+      </linearGradient>
+      <linearGradient id="m03_sky" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#bae6fd"/>
+        <stop offset="100%" stop-color="#7dd3fc"/>
+      </linearGradient>
+      <filter id="m03_sh" x="-4%" y="-4%" width="108%" height="114%">
+        <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+      </filter>
+    </defs>
+      <clipPath id="m03_clip"><rect x="0" y="0" width="390" height="844" rx="26"/></clipPath>
+      <g clip-path="url(#m03_clip)">
+        <rect x="0" y="0" width="390" height="844" fill="url(#m03_bg)"/>
+        <g id="MobileHeader">
+        <rect x="0" y="0" width="390" height="88" fill="#ffffff"/>
+        <rect x="0" y="85" width="390" height="3" fill="#0284c7"/>
+        <g id="StatusBar">
+      <text x="24" y="24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">09:41</text>
+      <g transform="translate(318 14)" fill="#0f172a">
+        <rect x="0" y="6" width="3" height="5" rx="0.8"/><rect x="4.5" y="4" width="3" height="7" rx="0.8"/>
+        <rect x="9" y="2" width="3" height="9" rx="0.8"/><rect x="13.5" y="0" width="3" height="11" rx="0.8"/>
+        <path d="M23 3.5a7.5 7.5 0 0 1 10 0M25 6.2a4.8 4.8 0 0 1 6 0" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="28" cy="9.5" r="1.2"/>
+        <rect x="38" y="1" width="21" height="10" rx="2.5" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+        <rect x="40" y="3" width="15" height="6" rx="1.2"/>
+        <rect x="60" y="4" width="2" height="4" rx="0.8"/>
+      </g>
+    </g>
+        <g transform="translate(16 51) scale(0.9167)" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></g>
+        <g transform="translate(52 46) scale(0.6667)">
+      <circle cx="24" cy="24" r="23" fill="#0284c7"/>
+      <circle cx="24" cy="24" r="20.5" fill="url(#m03_logo)" stroke="#bae6fd" stroke-width="1.5"/>
+      <g transform="translate(12.5 12) scale(0.96)" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/>
+      </g>
+    </g>
+        <text x="92" y="67" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="start">E-Ticketing Tengkayu</text>
+        
+        <circle cx="360" cy="62" r="15" fill="url(#m03_btn)" stroke="#e0f2fe" stroke-width="2"/>
+        <text x="360" y="66.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+      </g>
+        
+      <!-- Search Summary Bar -->
+      <g id="SearchSummary">
+        <rect x="16" y="102" width="358" height="62" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m03_sh)"/>
+        <g transform="translate(28 118) scale(0.8333)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.2V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></g>
+        <text x="56" y="128" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="start">Tarakan → Tanjung Selor</text>
+        <text x="56" y="146" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">Rabu, 09 Des 2026 · 2 Dewasa</text>
+        <g>
+      <rect x="296" y="117" width="66" height="30" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      
+      <text x="329" y="136.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="middle">Ubah</text>
+    </g>
+      </g>
+
+      <!-- Filter Dermaga Chips -->
+      <g id="DermagaFilter">
+        <g>
+      <rect x="16" y="176" width="82" height="30" rx="15" fill="url(#m03_btn)"/>
+      
+      <text x="57" y="195.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">Semua</text>
+    </g>
+        <g>
+      <rect x="104" y="176" width="84" height="30" rx="15" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      
+      <text x="146" y="194.96" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1f2937" text-anchor="middle">Dermaga 1</text>
+    </g>
+        <g>
+      <rect x="194" y="176" width="84" height="30" rx="15" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      
+      <text x="236" y="194.96" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1f2937" text-anchor="middle">Dermaga 2</text>
+    </g>
+        <g>
+      <rect x="284" y="176" width="84" height="30" rx="15" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      
+      <text x="326" y="194.96" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1f2937" text-anchor="middle">Dermaga 3</text>
+    </g>
+      </g>
+
+      <!-- Ship List -->
+      <g id="ShipList">
+        <g>
+                  <rect x="16" y="218" width="358" height="140" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m03_sh)"/>
+                  <rect x="28" y="232" width="38" height="38" rx="9" fill="#e0f2fe"/>
+                  <g transform="translate(37 241) scale(0.8333)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.2V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></g>
+                  <text x="76" y="248" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="start">SB. Minsen Express XI</text>
+                  <text x="76" y="265" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">Dermaga 1 · 1 j 30 m</text>
+                  <g>
+      <rect x="274" y="234" width="86" height="22" rx="11" fill="#dcfce7"/>
+      <text x="317" y="248.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#15803d" text-anchor="middle">Sisa 24 kursi</text>
+    </g>
+
+                  <line x1="28" y1="280" x2="362" y2="280" stroke="#e2e8f0"/>
+                  <text x="28" y="304" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#1f2937" text-anchor="start">07.30</text>
+                  <text x="86" y="301" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">→ Tiba 09.00 WITA</text>
+                  <text x="360" y="302" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="end">Rp 145.000</text>
+                  <text x="360" y="316" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="end">per orang</text>
+
+                  <g>
+      <rect x="28" y="320" width="158" height="28" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      
+      <text x="107" y="338.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="middle">Detail</text>
+    </g>
+                  <g>
+      <rect x="196" y="320" width="166" height="28" rx="7" fill="url(#m03_btn)"/>
+      
+      <text x="279" y="338.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">Pesan Sekarang</text>
+    </g>
+                </g><g>
+                  <rect x="16" y="370" width="358" height="140" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m03_sh)"/>
+                  <rect x="28" y="384" width="38" height="38" rx="9" fill="#e0f2fe"/>
+                  <g transform="translate(37 393) scale(0.8333)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.2V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></g>
+                  <text x="76" y="400" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="start">SB. Borneo Indah 02</text>
+                  <text x="76" y="417" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">Dermaga 2 · 1 j 30 m</text>
+                  <g>
+      <rect x="274" y="386" width="86" height="22" rx="11" fill="#fef3c7"/>
+      <text x="317" y="400.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#b45309" text-anchor="middle">Sisa 6 kursi</text>
+    </g>
+
+                  <line x1="28" y1="432" x2="362" y2="432" stroke="#e2e8f0"/>
+                  <text x="28" y="456" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#1f2937" text-anchor="start">09.00</text>
+                  <text x="86" y="453" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">→ Tiba 10.30 WITA</text>
+                  <text x="360" y="454" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="end">Rp 145.000</text>
+                  <text x="360" y="468" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="end">per orang</text>
+
+                  <g>
+      <rect x="28" y="472" width="158" height="28" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      
+      <text x="107" y="490.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="middle">Detail</text>
+    </g>
+                  <g>
+      <rect x="196" y="472" width="166" height="28" rx="7" fill="url(#m03_btn)"/>
+      
+      <text x="279" y="490.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">Pesan Sekarang</text>
+    </g>
+                </g><g>
+                  <rect x="16" y="522" width="358" height="140" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m03_sh)"/>
+                  <rect x="28" y="536" width="38" height="38" rx="9" fill="#e0f2fe"/>
+                  <g transform="translate(37 545) scale(0.8333)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.2V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></g>
+                  <text x="76" y="552" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="start">SB. Andalas VII</text>
+                  <text x="76" y="569" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">Dermaga 1 · 1 j 30 m</text>
+                  <g>
+      <rect x="274" y="538" width="86" height="22" rx="11" fill="#dcfce7"/>
+      <text x="317" y="552.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#15803d" text-anchor="middle">Sisa 31 kursi</text>
+    </g>
+
+                  <line x1="28" y1="584" x2="362" y2="584" stroke="#e2e8f0"/>
+                  <text x="28" y="608" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#1f2937" text-anchor="start">11.30</text>
+                  <text x="86" y="605" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">→ Tiba 13.00 WITA</text>
+                  <text x="360" y="606" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="end">Rp 145.000</text>
+                  <text x="360" y="620" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="end">per orang</text>
+
+                  <g>
+      <rect x="28" y="624" width="158" height="28" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      
+      <text x="107" y="642.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="middle">Detail</text>
+    </g>
+                  <g>
+      <rect x="196" y="624" width="166" height="28" rx="7" fill="url(#m03_btn)"/>
+      
+      <text x="279" y="642.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">Pesan Sekarang</text>
+    </g>
+                </g><g>
+                  <rect x="16" y="674" width="358" height="140" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#m03_sh)"/>
+                  <rect x="28" y="688" width="38" height="38" rx="9" fill="#e0f2fe"/>
+                  <g transform="translate(37 697) scale(0.8333)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.2V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.4 20A11.6 11.6 0 0 0 21 14l-8.2-3.6a2 2 0 0 0-1.6 0L3 14a11.6 11.6 0 0 0 2.8 7.8"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></g>
+                  <text x="76" y="704" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2937" text-anchor="start">SB. Rahayu Express IV</text>
+                  <text x="76" y="721" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">Dermaga 3 · 1 j 30 m</text>
+                  <g>
+      <rect x="274" y="690" width="86" height="22" rx="11" fill="#e5e7eb"/>
+      <text x="317" y="704.675" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#4b5563" text-anchor="middle">Penuh</text>
+    </g>
+
+                  <line x1="28" y1="736" x2="362" y2="736" stroke="#e2e8f0"/>
+                  <text x="28" y="760" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#1f2937" text-anchor="start">14.00</text>
+                  <text x="86" y="757" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7280" text-anchor="start">→ Tiba 15.30 WITA</text>
+                  <text x="360" y="758" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1" text-anchor="end">Rp 145.000</text>
+                  <text x="360" y="772" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" fill="#6b7280" text-anchor="end">per orang</text>
+
+                  <g>
+      <rect x="28" y="776" width="158" height="28" rx="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+      
+      <text x="107" y="794.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="middle">Detail</text>
+    </g>
+                  <g>
+      <rect x="196" y="776" width="166" height="28" rx="7" fill="#cbd5e1"/>
+      
+      <text x="279" y="794.14" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc" text-anchor="middle">Tidak Tersedia</text>
+    </g>
+                </g>
+      </g>
+    
+      </g>
+      <rect x="0.75" y="0.75" width="388.5" height="842.5" rx="25.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+    </svg>
