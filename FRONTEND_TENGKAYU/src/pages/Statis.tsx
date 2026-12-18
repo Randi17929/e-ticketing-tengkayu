@@ -186,6 +186,28 @@ export function Syarat() {
                     ))}
                 </ol>
             </section>
+            <section className="card" aria-labelledby="judul-privasi">
+                <h2 id="judul-privasi" className="card-title">
+                    <Ikon nama="shield" />
+                    Kebijakan Privasi & Penggunaan Data Google (Privacy Policy)
+                </h2>
+                <ol className="terms">
+                    {[
+                        'Data Accessed (Data yang Diakses): Saat masuk menggunakan Google Sign-In, aplikasi hanya mengakses data profil dasar berupa nama lengkap, alamat email, ID akun Google (sub), dan foto profil.',
+                        'Data Usage (Penggunaan Data): Data digunakan untuk autentikasi akun penumpang, identifikasi pemesanan tiket speedboat, pencocokan kepemilikan e-tiket, serta pengiriman pemberitahuan status pemesanan atau jadwal keberangkatan.',
+                        'Data Sharing (Pembagian Data): Data pengguna Google tidak dijual, tidak disewakan, dan tidak dibagikan kepada pihak ketiga mana pun di luar kebutuhan operasional pemesanan tiket pada Pelabuhan Tengkayu.',
+                        'Data Storage & Protection (Penyimpanan & Perlindungan Data): Data disimpan pada basis data MySQL yang terlindungi dengan koneksi terenkripsi HTTPS (SSL), autentikasi sesi cookie HttpOnly, dan perlindungan CSRF.',
+                        `Data Retention & Deletion (Penyimpanan & Penghapusan Data): Data disimpan selama akun dan riwayat pemesanan aktif diperlukan untuk layanan tiket. Pengguna dapat meminta penghapusan akun dan data pribadinya kapan saja dengan menghubungi ${info.kontak_cs.email} atau muhammadrandifebrian01@gmail.com.`,
+                    ].map((b, i) => (
+                        <li key={i}>
+                            <span className="no" aria-hidden="true">
+                                {i + 1}
+                            </span>
+                            <span>{b}</span>
+                        </li>
+                    ))}
+                </ol>
+            </section>
         </main>
     );
 }

@@ -4,7 +4,7 @@ import { KotakRekening } from '../components/AlatBayar';
 import { Ikon } from '../components/Ikon';
 import { RecaptchaBox } from '../components/RecaptchaBox';
 import { KotakKode, RincianPesanan } from '../components/RincianPesanan';
-import { Alert, Gagal, Memuat, Modal, Proses, useHitungMundur, useJudul } from '../components/Ui';
+import { Alert, Gagal, Memuat, Proses, useHitungMundur, useJudul } from '../components/Ui';
 import { UnggahBukti } from '../components/UnggahBukti';
 import { useInfo } from '../konteks/Info';
 import { useToast } from '../konteks/Toast';
@@ -272,35 +272,52 @@ export default function Pembayaran() {
                                 </div>
                             </form>
                             {bukaCaptcha && info.recaptcha_site_key && (
-                                <Modal
-                                    judul="Verifikasi Keamanan"
-                                    ikon="shield"
-                                    onTutup={() => {
-                                        if (!proses) setBukaCaptcha(false);
+                                <div
+                                    className="modal-overlay"
+                                    role="dialog"
+                                    aria-modal="true"
+                                    aria-labelledby="judul-captcha"
+                                    onClick={(e) => {
+                                        if (e.target === e.currentTarget && !proses) setBukaCaptcha(false);
                                     }}
-                                    aksi={
-                                        <button type="button" className="btn btn-outline btn-block" disabled={proses} onClick={() => setBukaCaptcha(false)}>
-                                            Batal
-                                        </button>
-                                    }
                                 >
-                                    <p className="muted mb-1">Centang kotak di bawah untuk melanjutkan pengiriman bukti pembayaran Anda.</p>
-                                    <RecaptchaBox
-                                        siteKey={info.recaptcha_site_key}
-                                        error={errCaptcha}
-                                        resetKey={captchaReset}
-                                        onToken={(token) => {
-                                            if (token) void prosesKirim(token);
-                                        }}
-                                    />
-                                    {proses && (
-                                        <p className="center-link muted">
-                                            <Proses sedang teks="Mengirim bukti pembayaran...">
-                                                Mengirim...
-                                            </Proses>
-                                        </p>
-                                    )}
-                                </Modal>
+                                    <div className="modal-card">
+                                        <div className="modal-head">
+                                            <Ikon nama="shield" />
+                                            <h2 id="judul-captcha">Verifikasi Keamanan</h2>
+                                            <button
+                                                type="button"
+                                                className="modal-close"
+                                                aria-label="Tutup"
+                                                disabled={proses}
+                                                onClick={() => setBukaCaptcha(false)}
+                                            >
+                                                <Ikon nama="x" />
+                                            </button>
+                                        </div>
+                                        <p className="muted mb-1">Centang kotak di bawah untuk melanjutkan pengiriman bukti pembayaran Anda.</p>
+                                        <RecaptchaBox
+                                            siteKey={info.recaptcha_site_key}
+                                            error={errCaptcha}
+                                            resetKey={captchaReset}
+                                            onToken={(token) => {
+                                                if (token) void prosesKirim(token);
+                                            }}
+                                        />
+                                        {proses && (
+                                            <p className="center-link muted">
+                                                <Proses sedang teks="Mengirim bukti pembayaran...">
+                                                    Mengirim...
+                                                </Proses>
+                                            </p>
+                                        )}
+                                        <div className="modal-foot">
+                                            <button type="button" className="btn btn-outline btn-block" disabled={proses} onClick={() => setBukaCaptcha(false)}>
+                                                Batal
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
                             )}
                         </>
                     )}
